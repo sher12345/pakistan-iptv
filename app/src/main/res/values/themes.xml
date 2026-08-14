@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.PakistanIPTV" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#0D0D0F</item>
+        <item name="colorPrimary">#2A6BFF</item>
+        <item name="colorPrimaryDark">#173B8F</item>
+        <item name="colorAccent">#2A6BFF</item>
+    </style>
+</resources>

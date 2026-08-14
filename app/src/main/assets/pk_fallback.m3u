@@ -1,0 +1,133 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="8XM.pk@SD",8XM
+http://115.42.65.142:9981/stream/channelid/582886861
+#EXTINF:-1 tvg-id="92NewsHD.pk@SD",92 News HD
+http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8
+#EXTINF:-1 tvg-id="APlusTV.pk@SD",A-Plus TV
+http://115.42.65.142:9981/stream/channelid/113328724
+#EXTINF:-1 tvg-id="AajEntertainment.pk@SD",Aaj Entertainment
+https://ml-pull-dvc-myco.io:2096/AAJ_ENTERTAINMENT/index.m3u8
+#EXTINF:-1 tvg-id="AajNews.pk@SD",Aaj News
+http://115.42.65.142:9981/stream/channelid/750987367
+#EXTINF:-1 tvg-id="AbbTakk.pk@SD",Abb Takk
+http://115.42.65.142:9981/stream/channelid/852828604
+#EXTINF:-1 tvg-id="ABNNews.pk@SD",ABN News
+https://vodzong.mjunoon.tv:8087/streamtest/ABN-161/playlist.m3u8
+#EXTINF:-1 tvg-id="AikNews.pk@SD",Aik News
+https://video.primexsports.com/pnn/live/playlist.m3u8
+#EXTINF:-1 tvg-id="ApnaChannel.pk@SD",Apna Channel
+http://115.42.65.142:9981/stream/channelid/1273966657
+#EXTINF:-1 tvg-id="ARYDigital.pk@USA",ARY Digital USA
+#EXTVLCOPT:http-referrer=https://live.arydigital.tv/
+https://6zklx4wryw9b-hls-live.5centscdn.com/arydigitalusa/498f1704b692c3ad4dbfdf5ba5d04536.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="ARYMusik.pk@SD",ARY Musik
+#EXTVLCOPT:http-referrer=https://live.arydigital.tv/
+https://arymusik.aryzap.com/3fd38b2c62d0c3bbd74aedabb533c03a/6459fa78/v1/01847ac7a4930b8ed5aa6ed04aba/01847ac8f5f70b8ed5aa6ed04abd/main.m3u8
+#EXTINF:-1 tvg-id="ARYNews.pk@Pakistan",ARY News
+http://115.42.65.142:9981/stream/channelid/322092446
+#EXTINF:-1 tvg-id="ARYZindagi.pk@SD",ARY Zindagi
+http://115.42.65.142:9981/stream/channelid/1064070262
+#EXTINF:-1 tvg-id="ATV.pk@SD",ATV
+http://115.42.65.142:9981/stream/channelid/299762256
+#EXTINF:-1 tvg-id="AVTKhyber.pk@SD",AVT Khyber
+http://115.42.65.142:9981/stream/channelid/1380586642
+#EXTINF:-1 tvg-id="BolEntertainment.pk@SD",Bol Entertainment
+https://ml-pull-dvc-myco.io:2096/BOL_ENTERTAINMENT/index.m3u8
+#EXTINF:-1 tvg-id="City41.pk@SD",City 41
+http://163.61.227.29:8000/play/a02r/index.m3u8
+#EXTINF:-1 tvg-id="DiscoverPakistan.pk@SD",Discover Pakistan
+https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
+#EXTINF:-1 tvg-id="DunyaNews.pk@SD",Dunya News
+https://intl.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
+#EXTINF:-1 tvg-id="ExpressEntertainment.pk@SD",Express Entertainment
+https://ml-pull-dvc-myco.io:2096/EXPRESS_ENTERTAINMENT/index.m3u8
+#EXTINF:-1 tvg-id="Filmazia.pk@SD",Filmazia
+http://103.250.28.74:8000/play/a02k/index.m3u8
+#EXTINF:-1 tvg-id="GeoKahani.pk@SD",Geo Kahani
+http://116.90.120.151:8000/play/a023/index.m3u8
+#EXTINF:-1 tvg-id="GeoNews.pk@SD",Geo News
+http://116.90.120.151:8000/play/a020/index.m3u8
+#EXTINF:-1 tvg-id="GeoTez.pk@SD",Geo Tez
+https://jk3lz82elw79-hls-live.5centscdn.com/newgeonews/07811dc6c422334ce36a09ff5cd6fe71.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="HarPalGeo.pk@SD",HarPal Geo
+https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="HumNews.pk@SD",Hum News
+http://116.90.120.151:8000/play/a024/index.m3u8
+#EXTINF:-1 tvg-id="Kay2HD.pk@SD",Kay2 HD
+http://103.250.28.74:8000/play/a027/index.m3u8
+#EXTINF:-1 tvg-id="KidsZone.pk@SD",Kids Zone
+http://103.250.28.74:8000/play/a04m/index.m3u8
+#EXTINF:-1 tvg-id="KohenoorNews.pk@SD",Kohenoor News
+http://103.250.28.74:8000/play/a00r/index.m3u8
+#EXTINF:-1 tvg-id="KTNNews.pk@SD",KTN News
+https://vodzong.mjunoon.tv:8087/streamtest/KTNNews-151/playlist.m3u8
+#EXTINF:-1 tvg-id="LahoreNews.pk@SD",Lahore News
+https://vcdn.dunyanews.tv/lahorelive/ngrp:lnews_1_all/playlist.m3u8
+#EXTINF:-1 tvg-id="LahoreRang.pk@SD",Lahore Rang
+http://103.250.28.74:8000/play/a01q/index.m3u8
+#EXTINF:-1 tvg-id="LTNFamily.pk@SD",LTN Family
+http://103.250.28.74:8000/play/a02j/index.m3u8
+#EXTINF:-1 tvg-id="MasalaTV.pk@SD",Masala TV
+http://103.250.28.74:8000/play/a02x/index.m3u8
+#EXTINF:-1 tvg-id="MashriqTV.pk@SD",Mashriq TV
+http://103.250.28.74:8000/play/a02s/index.m3u8
+#EXTINF:-1 tvg-id="MehranTV.pk@SD",Mehran TV
+http://103.250.28.74:8000/play/a00m/index.m3u8
+#EXTINF:-1 tvg-id="Metro1News.pk@SD",Metro1 News
+http://103.250.28.74:8000/play/a04u/index.m3u8
+#EXTINF:-1 tvg-id="NeoNews.pk@SD",Neo News
+http://103.250.28.74:8000/play/a01p/index.m3u8
+#EXTINF:-1 tvg-id="NewsOne.pk@SD",News One
+http://103.250.28.74:8000/play/a04j/index.m3u8
+#EXTINF:-1 tvg-id="ONNewsHD.pk@SD",ON News HD
+http://103.250.28.74:8000/play/a046/index.m3u8
+#EXTINF:-1 tvg-id="OneGolf.pk@SD",One Golf
+http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8
+#EXTINF:-1 tvg-id="PaighanTV.pk@SD",Paighan TV
+http://116.90.120.151:8000/play/a00h/index.m3u8
+#EXTINF:-1 tvg-id="Pashto1.pk@SD",Pashto 1
+http://103.250.28.74:8000/play/a00t/index.m3u8
+#EXTINF:-1 tvg-id="PlayEntertainment.pk@SD",Play Entertainment
+http://103.250.28.74:8000/play/a050/index.m3u8
+#EXTINF:-1 tvg-id="PTVGlobal.pk@SD",PTV Global
+http://103.250.28.74:8000/play/a018/index.m3u8
+#EXTINF:-1 tvg-id="PTVNews.pk@SD",PTV News
+http://103.250.28.74:8000/play/a017/index.m3u8
+#EXTINF:-1 tvg-id="PTVSports.pk@SD",PTV Sports
+http://103.250.28.74:8000/play/a019/index.m3u8
+#EXTINF:-1 tvg-id="PublicNews.pk@SD",Public News
+http://103.250.28.74:8000/play/a04g/index.m3u8
+#EXTINF:-1 tvg-id="QuranTV.pk@SD",Quran TV
+http://103.250.28.74:8000/play/a03e/index.m3u8
+#EXTINF:-1 tvg-id="Rohi.pk@SD",Rohi
+http://103.250.28.74:8000/play/a00d/index.m3u8
+#EXTINF:-1 tvg-id="RozeNews.pk@SD",Roze News
+http://103.250.28.74:8000/play/a01k/index.m3u8
+#EXTINF:-1 tvg-id="SamaaTV.pk@SD",Samaa TV
+http://103.250.28.74:8000/play/a022/index.m3u8
+#EXTINF:-1 tvg-id="SilverScreen.pk@SD",Silver Screen
+http://103.250.28.74:8000/play/a044/index.m3u8
+#EXTINF:-1 tvg-id="SindhTV.pk@SD",Sindh TV
+http://103.250.28.74:8000/play/a00u/index.m3u8
+#EXTINF:-1 tvg-id="SindhTVNews.pk@SD",Sindh TV News
+http://103.250.28.74:8000/play/a00v/index.m3u8
+#EXTINF:-1 tvg-id="StarAsia.pk@SD",Star Asia
+http://103.250.28.74:8000/play/a010/index.m3u8
+#EXTINF:-1 tvg-id="SuchTV.pk@SD",Such TV
+https://video.primexsports.com/suchnews/live/playlist.m3u8
+#EXTINF:-1 tvg-id="SunoNewsHD.pk@SD",Suno News HD
+http://103.250.28.74:8000/play/a02a/index.m3u8
+#EXTINF:-1 tvg-id="TenSportsPakistan.pk@SD",Ten Sports Pakistan
+http://121.91.61.106:8000/play/a04h/index.m3u8
+#EXTINF:-1 tvg-id="TVOneGlobal.pk@SD",TV One Global
+http://103.250.28.74:8000/play/a04i/index.m3u8
+#EXTINF:-1 tvg-id="TVToday.pk@SD",TV Today
+http://103.250.28.74:8000/play/a06e/index.m3u8
+#EXTINF:-1 tvg-id="VenusHD.pk@SD",Venus HD
+http://103.250.28.74:8000/play/a04x/index.m3u8
+#EXTINF:-1 tvg-id="VSHNews.pk@SD",VSH News
+http://103.250.28.74:8000/play/a00w/index.m3u8
+#EXTINF:-1 tvg-id="WasebTV.pk@SD",Waseb TV
+http://103.250.28.74:8000/play/a04k/index.m3u8
+#EXTINF:-1 tvg-id="Filmax.pk@SD",Filmax
+https://s3.ideationtec.live/Filmax/Filmax.m3u8
